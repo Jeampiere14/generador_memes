@@ -38,6 +38,7 @@ def descargar_meme(url, nombre_archivo="meme.jpg"):
         return None
 
 # Descargar el meme
+archivo_meme = None
 if meme_url:
     archivo_meme = descargar_meme(meme_url)
 
